@@ -1,0 +1,19 @@
+We added a GUI, order history, order cancellation, and the ability to have multiple
+different users.
+	
+To me, seperation of concerns means seperating a project, similarly to MVC, so that
+bugs are easier to track down, compared to having to go through a large chuck of 
+code that is very involved with itself.
+
+It works pretty intuitively, where the view displays the information before and 
+after the user interacts with the model so that the user has all the information
+to make their next decision.
+
+The GUI revealed that it worked well, if I started over, I would implement the 
+ability to pick up orders once they are ready.
+
+At the beginning, it was the most difficult to make it all work together but later
+on, like when adding the GUI, it was more just adding on top of everything already there.
+
+In the later projects, I had to use genAI less because of using it in the 
+previous projects, so I just used what I learned.
