@@ -1,0 +1,6 @@
+1. We had quite a few changes from specification to the actual implementation of the project. They mostly comprised of making stretch goals into regular features of the project due to the fact that they were needed for any full functionality of the project rather than challenging targets
+2. As we were at the end of the semester of the course to me as of now separation of concerns, Is rather than looking at the program as a whole with all of its complicated and distinct parts, you focus on each individual part, perfect it to your specification and pull everything together
+3. Keeping the model and the view apart helped to see the project from two different perspectives and allowed us to get a better range of the project overall
+4. For me personally, adding the D4 feature did not reveal much about our design, if we were to do this project again I would choose to add the same deliverable change.
+5. 
+6. Our GenAI usage has shifted over the past four deliverables due to the fact that in the beginning I believe that we might have relied a bit more on AI writing the tests, then we should have, Whereas now we are actually making sure that we understand why the test went wrong or even why they went right.
