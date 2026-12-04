@@ -1,8 +1,6 @@
 # Project 3 Individual Reflection — Jonathan Mesfin (Group 54, Hungry Hokies)
 
-> **Draft.** Based on our Deliverable 2 specification and the code, commit
-> history and READMEs of Projects 1, 2 and 3. Edit it into your own words
-> before submitting.
+## Jonathan Mesfin
 
 ## 1. What changed from the spec, and why?
 
