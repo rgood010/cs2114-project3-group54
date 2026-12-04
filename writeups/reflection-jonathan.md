@@ -1,8 +1,8 @@
 # Project 3 Individual Reflection — Jonathan Mesfin (Group 54, Hungry Hokies)
 
 > **Draft.** Based on our Deliverable 2 specification and the code, commit
-> history and README in this repo. Edit it into your own words before
-> submitting. Items in [brackets] need information that is not in the repo.
+> history and READMEs of Projects 1, 2 and 3. Edit it into your own words
+> before submitting.
 
 ## 1. What changed from the spec, and why?
 
@@ -122,8 +122,26 @@ mobile views, we used a shared base class instead.
 
 ## 6. How did your approach to using GenAI shift across all three projects?
 
-[Project 1: describe how you used GenAI, from your P1 GenAI note.] [Project 2:
-describe how you used GenAI, from your P2 GenAI note.]
+In Project 1, Terminal Trials, we used GenAI mainly for test cases. I wrote my
+parts of the game by hand over about two weeks: the `Player` class, the
+`Goblin` and `Zombie` subclasses and their constructors, methods in the `Game`
+class, the upgrade method, enemy balancing, and the fix for the game not ending
+when the player died while fleeing. A teammate used AI to generate the
+`BossTest` class. On the last day, I used Claude Code to fix the test suite
+and to clean up errors and bugs in our game logic. In the process it also
+rebalanced combat, limited fleeing, hardened input handling, and wrote the
+README. GenAI was a testing and cleanup tool for a game we had already built
+ourselves.
+
+In Project 2, RaffleNight, I swung to the other extreme. We wrote a full
+specification first, with the class design, UML, a method table with Big-O,
+where validation lives, and a test plan. I gave that whole spec to Claude, and
+it generated the Java source, the JUnit tests, and a draft of the README in one
+go. It also flagged the places where the spec was ambiguous or where it had to
+depart from it. Our review was fairly light: each of us read over one or two
+generated classes, and we ran the program to see that it worked. I revised the
+README and filled in its gaps. Looking back, the code worked, but we
+understood it less deeply than code we had written ourselves.
 
 In Project 3 my approach shifted across the deliverables. For the
 Deliverable 2 specification, I used GenAI to generate a class diagram from our
@@ -142,8 +160,14 @@ Deliverable 3 Next Steps predicted. Because we had written that prediction
 first, I could check whether its changes matched our design instead of
 accepting whatever it produced.
 
-Overall, I went from using GenAI to write about my design to using it to write
-the code. The more code it wrote, the more my own work shifted to specifying,
-predicting and verifying. I learned that a clear spec and a written prediction
-are what made the generated code trustworthy. I also learned to attribute GenAI
-use per file and per change rather than once for the whole project.
+Across the three projects, I went from writing the code myself and using
+GenAI to clean it up, to letting GenAI write almost everything from a spec, to
+a middle ground in Project 3. There, I still wrote some parts first, and I
+checked the generated code much more carefully. The difference from Project 2
+was that we wrote a prediction of what each change should touch before asking
+for it, and we had 137 tests to prove the code did what the spec said. The more
+code GenAI wrote, the more my own work shifted to specifying, predicting and
+verifying. I learned that a clear spec and a way to check the output are what
+make generated code trustworthy. Our attribution also became more precise:
+Project 1's README had no GenAI note, Project 2 had one per file, and
+Project 3 recorded it per file and per change.
