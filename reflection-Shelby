@@ -2,5 +2,5 @@
 2. As we were at the end of the semester of the course to me as of now separation of concerns, Is rather than looking at the program as a whole with all of its complicated and distinct parts, you focus on each individual part, perfect it to your specification and pull everything together
 3. Keeping the model and the view apart helped to see the project from two different perspectives and allowed us to get a better range of the project overall
 4. For me personally, adding the D4 feature did not reveal much about our design, if we were to do this project again I would choose to add the same deliverable change.
-5. 
+5. When it comes to how the MVC felt overhead, And main things a little bit more complicated before the butter because it allowed us to see the intricate parts of the program and how they all flow to work together. 
 6. Our GenAI usage has shifted over the past four deliverables due to the fact that in the beginning I believe that we might have relied a bit more on AI writing the tests, then we should have, Whereas now we are actually making sure that we understand why the test went wrong or even why they went right.
